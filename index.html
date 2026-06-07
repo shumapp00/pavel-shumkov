@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Павел Шумков | Sales Executive</title>
+<style>
+:root{--bg:#050816;--card:#0f172a;--accent:#60a5fa;--text:#e5e7eb}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--text)}
+.hero{min-height:100vh;background:linear-gradient(rgba(5,8,22,.55),rgba(5,8,22,.9)),url('hero.jpg') center/cover;display:flex;align-items:center}
+.wrap{max-width:1200px;margin:auto;padding:24px}
+.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center}
+.photo{width:100%;border-radius:24px}
+.badge{display:inline-block;padding:10px 16px;border:1px solid #284a8a;border-radius:999px;color:var(--accent)}
+h1{font-size:clamp(48px,8vw,92px)}
+h2{font-size:40px;margin-bottom:24px}
+.lead{font-size:24px;margin:16px 0}
+.btn{display:inline-block;background:var(--accent);padding:14px 22px;border-radius:14px;color:white;text-decoration:none;margin-right:10px}
+section{padding:90px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);padding:24px;border-radius:20px}
+.num{font-size:42px;color:var(--accent);font-weight:bold}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.gallery img{width:100%;height:340px;object-fit:cover;border-radius:18px}
+.timeline .card{margin-bottom:14px}
+footer{padding:50px 0;border-top:1px solid #1f2937;text-align:center}
+@media(max-width:800px){.hero-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="hero">
+<div class="wrap hero-grid">
+<div>
+<div class="badge">B2B/B2C SALES EXECUTIVE</div>
+<h1>Павел Шумков</h1>
+<p class="lead">Превращаю переговоры в сделки</p>
+<p>Опыт в EdTech, телекоме и недвижимости. Холодные продажи, переговоры, сопровождение сделок и развитие клиентской базы.</p><br>
+<a class="btn" href="mailto:shumapp@mail.ru">Email</a>
+<a class="btn" href="https://t.me/pathrea">Telegram</a>
+</div>
+<img src="hero.jpg" class="photo">
+</div>
+</div>
+
+<section>
+<div class="wrap">
+<h2>Результаты</h2>
+<div class="grid">
+<div class="card"><div class="num">19 млн ₽</div><p>Самая крупная сделка</p></div>
+<div class="card"><div class="num">300 тыс ₽</div><p>Средний чек</p></div>
+<div class="card"><div class="num">70-100</div><p>Звонков ежедневно</p></div>
+<div class="card"><div class="num">130%</div><p>Выполнение плана</p></div>
+<div class="card"><div class="num">140%</div><p>Лучший результат стажировки</p></div>
+<div class="card"><div class="num">5+</div><p>Лет опыта</p></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2>Почему я</h2>
+<div class="grid">
+<div class="card">Сильные навыки холодных продаж и поиска клиентов.</div>
+<div class="card">Умею объяснять сложные продукты простым языком.</div>
+<div class="card">Быстро адаптируюсь к новым нишам.</div>
+<div class="card">Ориентирован на измеримый результат.</div>
+</div>
+</div>
+</section>
+
+<section class="timeline">
+<div class="wrap">
+<h2>Опыт работы</h2>
+<div class="card"><b>Skillbox (2021–2023)</b><br>Менеджер по продажам. Выполнение плана 110–130%.</div>
+<div class="card"><b>Тетрика (2025–2026)</b><br>Продажи по SPIN, конверсия 25–35%.</div>
+<div class="card"><b>Ростелеком (2023–2024)</b><br>Привлечение и подключение клиентов.</div>
+<div class="card"><b>TREND (2020–2021)</b><br>140% выполнения плана в период стажировки.</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2>Фотогалерея</h2>
+<div class="gallery">
+<img src="photo1.jpg"><img src="photo2.jpg"><img src="photo3.jpg"><img src="photo4.jpg"><img src="photo5.jpg">
+</div>
+</div>
+</section>
+
+<footer>
+<h3>Павел Шумков</h3>
+<p>Телефон: 8 (933) 284-88-98</p>
+<p>shumapp@mail.ru • @pathrea</p>
+</footer>
+
+</body>
+</html>
