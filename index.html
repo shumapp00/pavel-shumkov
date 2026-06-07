@@ -1,31 +1,38 @@
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Павел Шумков | Sales Executive</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#050816;--card:#0f172a;--accent:#60a5fa;--text:#e5e7eb}
-*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
-body{font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--text)}
-.hero{min-height:100vh;background:linear-gradient(rgba(5,8,22,.55),rgba(5,8,22,.9)),url('hero.jpg') center/cover;display:flex;align-items:center}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Inter,sans-serif;background:#050816;color:#fff;overflow-x:hidden}
+.hero{min-height:100vh;background:linear-gradient(135deg,#050816cc,#0b1028dd),url(hero.jpg) center/cover;display:flex;align-items:center}
 .wrap{max-width:1200px;margin:auto;padding:24px}
-.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center}
-.photo{width:100%;border-radius:24px}
-.badge{display:inline-block;padding:10px 16px;border:1px solid #284a8a;border-radius:999px;color:var(--accent)}
-h1{font-size:clamp(48px,8vw,92px)}
-h2{font-size:40px;margin-bottom:24px}
-.lead{font-size:24px;margin:16px 0}
-.btn{display:inline-block;background:var(--accent);padding:14px 22px;border-radius:14px;color:white;text-decoration:none;margin-right:10px}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.hero img{width:100%;border-radius:30px;box-shadow:0 0 60px rgba(96,165,250,.35)}
+.badge{display:inline-block;padding:10px 18px;border:1px solid #60a5fa;border-radius:999px;color:#60a5fa}
+h1{font-size:clamp(52px,9vw,96px);font-weight:800}
+.tag{font-size:28px;margin:15px 0;color:#cbd5e1}
+.lead{font-size:20px;color:#94a3b8}
+.btn{display:inline-block;margin:8px;padding:16px 24px;border-radius:14px;text-decoration:none;font-weight:700;transition:.3s}
+.btn1{background:#60a5fa;color:#fff}.btn2{background:#111827;color:#fff;border:1px solid #374151}
+.btn:hover{transform:translateY(-3px) scale(1.03)}
 section{padding:90px 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-.card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);padding:24px;border-radius:20px}
-.num{font-size:42px;color:var(--accent);font-weight:bold}
+h2{font-size:42px;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);padding:24px;border-radius:24px;backdrop-filter:blur(14px)}
+.num{font-size:42px;color:#60a5fa;font-weight:800}
+.timeline .card{margin-bottom:16px}
 .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.gallery img{width:100%;height:340px;object-fit:cover;border-radius:18px}
-.timeline .card{margin-bottom:14px}
-footer{padding:50px 0;border-top:1px solid #1f2937;text-align:center}
-@media(max-width:800px){.hero-grid{grid-template-columns:1fr}}
+.gallery img{width:100%;height:340px;object-fit:cover;border-radius:20px}
+.cta{text-align:center;padding:120px 20px;background:linear-gradient(135deg,#0f172a,#111827)}
+footer{text-align:center;padding:40px;border-top:1px solid #1f2937}
+.reveal{opacity:0;transform:translateY(40px);transition:1s}
+.reveal.show{opacity:1;transform:none}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -33,67 +40,67 @@ footer{padding:50px 0;border-top:1px solid #1f2937;text-align:center}
 <div class="hero">
 <div class="wrap hero-grid">
 <div>
-<div class="badge">B2B/B2C SALES EXECUTIVE</div>
+<div class="badge">B2B / B2C SALES EXECUTIVE</div>
 <h1>Павел Шумков</h1>
-<p class="lead">Превращаю переговоры в сделки</p>
-<p>Опыт в EdTech, телекоме и недвижимости. Холодные продажи, переговоры, сопровождение сделок и развитие клиентской базы.</p><br>
-<a class="btn" href="mailto:shumapp@mail.ru">Email</a>
-<a class="btn" href="https://t.me/pathrea">Telegram</a>
+<div class="tag">Превращаю переговоры в сделки</div>
+<p class="lead">5+ лет опыта в продажах. Холодный поиск, переговоры, развитие клиентов и закрытие сделок.</p><br>
+<a class="btn btn1" href="Pavel_Shumkov_Resume.pdf">📄 Скачать резюме</a>
+<a class="btn btn2" target="_blank" href="https://hh.ru/resume/7e6be593ff076d36110039ed1f4d52464e4534">🚀 HH.ru</a>
+<a class="btn btn2" target="_blank" href="https://t.me/pathrea">💬 Telegram</a>
 </div>
-<img src="hero.jpg" class="photo">
+<div><img src="hero.jpg"></div>
 </div>
 </div>
 
-<section>
-<div class="wrap">
-<h2>Результаты</h2>
+<section class="wrap reveal">
+<h2>Результаты говорят сами за себя</h2>
 <div class="grid">
-<div class="card"><div class="num">19 млн ₽</div><p>Самая крупная сделка</p></div>
-<div class="card"><div class="num">300 тыс ₽</div><p>Средний чек</p></div>
-<div class="card"><div class="num">70-100</div><p>Звонков ежедневно</p></div>
-<div class="card"><div class="num">130%</div><p>Выполнение плана</p></div>
-<div class="card"><div class="num">140%</div><p>Лучший результат стажировки</p></div>
-<div class="card"><div class="num">5+</div><p>Лет опыта</p></div>
-</div>
+<div class="card"><div class="num">19 млн ₽</div>Самая крупная сделка</div>
+<div class="card"><div class="num">300 тыс ₽</div>Средний чек</div>
+<div class="card"><div class="num">70–100</div>Звонков ежедневно</div>
+<div class="card"><div class="num">130%</div>Регулярное выполнение плана</div>
+<div class="card"><div class="num">140%</div>Результат стажировки</div>
+<div class="card"><div class="num">5+</div>Лет опыта</div>
 </div>
 </section>
 
-<section>
-<div class="wrap">
-<h2>Почему я</h2>
+<section class="wrap reveal">
+<h2>Почему работодатели выбирают меня</h2>
 <div class="grid">
-<div class="card">Сильные навыки холодных продаж и поиска клиентов.</div>
-<div class="card">Умею объяснять сложные продукты простым языком.</div>
-<div class="card">Быстро адаптируюсь к новым нишам.</div>
-<div class="card">Ориентирован на измеримый результат.</div>
-</div>
-</div>
-</section>
-
-<section class="timeline">
-<div class="wrap">
-<h2>Опыт работы</h2>
-<div class="card"><b>Skillbox (2021–2023)</b><br>Менеджер по продажам. Выполнение плана 110–130%.</div>
-<div class="card"><b>Тетрика (2025–2026)</b><br>Продажи по SPIN, конверсия 25–35%.</div>
-<div class="card"><b>Ростелеком (2023–2024)</b><br>Привлечение и подключение клиентов.</div>
-<div class="card"><b>TREND (2020–2021)</b><br>140% выполнения плана в период стажировки.</div>
+<div class="card">🎯 Уверенно работаю с холодной базой и ЛПР.</div>
+<div class="card">📈 Нацелен на измеримый финансовый результат.</div>
+<div class="card">🧠 Быстро разбираюсь в новых продуктах.</div>
+<div class="card">🤝 Объясняю сложное простым языком.</div>
 </div>
 </section>
 
-<section>
-<div class="wrap">
-<h2>Фотогалерея</h2>
+<section class="wrap reveal timeline">
+<h2>Карьерный путь</h2>
+<div class="card"><b>Skillbox (2021–2023)</b><br>Выполнение плана 110–130%</div>
+<div class="card"><b>Тетрика (2025–2026)</b><br>Конверсия 25–35%, продажи по SPIN</div>
+<div class="card"><b>Ростелеком (2023–2024)</b><br>Привлечение и подключение клиентов</div>
+<div class="card"><b>TREND (2020–2021)</b><br>140% выполнения плана в период стажировки</div>
+</section>
+
+<section class="wrap reveal">
+<h2>Личный бренд</h2>
 <div class="gallery">
 <img src="photo1.jpg"><img src="photo2.jpg"><img src="photo3.jpg"><img src="photo4.jpg"><img src="photo5.jpg">
 </div>
-</div>
 </section>
 
+<div class="cta">
+<h2>Ищете сильного продажника?</h2>
+<p>Готов обсудить задачи и показать результат.</p><br>
+<a class="btn btn1" href="mailto:shumapp@mail.ru">Назначить собеседование</a>
+</div>
+
 <footer>
-<h3>Павел Шумков</h3>
-<p>Телефон: 8 (933) 284-88-98</p>
-<p>shumapp@mail.ru • @pathrea</p>
+Павел Шумков • 8 (933) 284-88-98 • shumapp@mail.ru • @pathrea
 </footer>
 
-</body>
-</html>
+<script>
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')}));
+document.querySelectorAll('.reveal').forEach(x=>obs.observe(x));
+</script>
+</body></html>
